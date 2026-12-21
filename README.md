@@ -17,6 +17,20 @@ Bilgisayar mühendisliği öğrencisinin **transkriptini, GitHub'ını, CV'sini 
 
 ---
 
+## Örnek çıktı
+
+**Üç rol için hazırlık puanı**
+
+![Üç rolün hazırlık puanı kartları](gorseller/rapor-puanlar.png)
+
+**Puanın nedeni, en yakın ilanlar ve eksik beceriler**
+
+![Yapay Zekâ rolünün ayrıntılı raporu](gorseller/rapor-ai-detay.png)
+
+*Erken sürümden (Aralık 2026) örnek çıktı. Gönüllü bir öğrencinin raporundan, izniyle alınmış ve kimlik bilgisi içermeyen iki kesittir.*
+
+---
+
 ## İçindekiler
 1. [Nasıl çalışır?](#1-nasıl-çalışır)
 2. [Kurulum (Windows)](#2-kurulum-windows)
@@ -246,7 +260,7 @@ Kendi verinle sıfırdan eğitmek istersen: `kariyer/uretec.py` ve `kariyer/uret
 | İlan veri seti, müfredat, eşleme, sözlük | ✅ | Herkese açık kaynaklardan; müfredatta öğretim elemanı adları yok |
 | Eğitilmiş model (`model/`) | ✅ | **Sadece kurgusal öğrencilerle** eğitildi |
 | Eğitim tablosu (`veri/egitim_verisi.csv`) | ✅ | Kurgusal öğrencilerin ölçümleri + LLM yargıç puanları; belge ve gerçek öğrenci içermez |
-| Gerçek öğrenci belgeleri, okunan dosyalar, raporlar, insan etiketleri | ❌ | KVKK: hiçbir zaman depoya konmaz; sadece yerelde, yerel modelle işlenir |
+| Gerçek öğrenci belgeleri, okunan dosyalar, raporlar, insan etiketleri | ❌ | KVKK: depoya konmaz; sadece yerelde, yerel modelle işlenir. Tek istisna: "Örnek çıktı" bölümündeki, sahibinin izniyle paylaşılan ve kimlik bilgisi içermeyen iki rapor kesiti |
 | Kurgusal öğrenci belgeleri, etiketleme paketleri ve promptu | ❌ | Gerek yok; eğitim için tablo yeterli |
 | Ham ilan metinleri | ❌ | Telif ve kaynak gizliliği |
 
