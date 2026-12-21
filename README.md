@@ -1,7 +1,6 @@
-Durmuş Talha İnan · Emirhan Çimen · Burak Şahin Özay
-
-
 # 🎓 Kariyer Analiz Asistanı
+
+**Ekip projesi:** Durmuş Talha İnan · Emirhan Çimen · Burak Şahin Özay ([Ekip](#10-ekip))
 
 Bilgisayar mühendisliği öğrencisinin **transkriptini, GitHub'ını, CV'sini ve staj defterlerini** okuyup gerçek iş ilanlarıyla karşılaştıran, **tamamen kendi bilgisayarında çalışan** bir makine öğrenmesi uygulaması.
 
@@ -28,6 +27,7 @@ Bilgisayar mühendisliği öğrencisinin **transkriptini, GitHub'ını, CV'sini 
 7. [Modeli kendin yeniden eğitmek](#7-modeli-kendin-yeniden-eğitmek)
 8. [Gizlilik ve veri](#8-gizlilik-ve-veri)
 9. [Sınırlamalar ve gelecek çalışmalar](#9-sınırlamalar-ve-gelecek-çalışmalar)
+10. [Ekip](#10-ekip)
 
 ---
 
@@ -273,4 +273,14 @@ Ek kurallar:
 
 ---
 
-*Bu proje bir bilgisayar mühendisliği öğrencisinin bitirme/kişisel projesi olarak geliştirildi. Lisans henüz belirlenmedi.*
+## 10. Ekip
+
+Bu proje üç kişilik bir ekip tarafından geliştirildi:
+
+- Durmuş Talha İnan
+- Emirhan Çimen
+- [Burak Şahin Özay](https://github.com/Burakozay23)
+
+---
+
+*Lisans henüz belirlenmedi.*
